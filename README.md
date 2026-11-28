@@ -1,8 +1,8 @@
 # Hi, I'm Vivian 👋
 
-### Aspiring Data Analyst | Business Intelligence Enthusiast | Pharm.D Student
+### Data Analyst | Business Intelligence Analyst | Pharm.D Student
 
-I'm an aspiring Data Analyst with a background in Pharmacy and a strong interest in transforming data into meaningful insights that support informed business decisions.
+I'm a Data Analyst with a background in Pharmacy and a strong interest in transforming data into meaningful insights that support informed business decisions.
 
 I work with **Microsoft Excel, SQL, Power BI and SPSS** to clean, analyze, visualize and interpret data.
 
